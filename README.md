@@ -119,7 +119,7 @@ npm run dev
 
 ## 🌐 Live Demo
 
-(Add your live project URL here)
+https://rizq-share.gt.tc/
 
 ---
 
