@@ -1,0 +1,10 @@
+/* Custom Styles - Tailwind handled by CDN in index.html */
+
+:root {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-urdu: "Noto Nastaliq Urdu", serif;
+}
+
+body {
+  font-family: var(--font-sans);
+}

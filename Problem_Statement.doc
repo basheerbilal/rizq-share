@@ -1,0 +1,57 @@
+<html xmlns:o='urn:schemas-microsoft-com:office:office' xmlns:w='urn:schemas-microsoft-com:office:word' xmlns='http://www.w3.org/TR/REC-html40'>
+<head><meta charset='utf-8'><title>Rizq-Share Problem Statement</title>
+<style>
+    body { font-family: 'Segoe UI', Arial, sans-serif; line-height: 1.6; }
+    .header { text-align: center; border-bottom: 2px solid #059669; padding-bottom: 20px; }
+    h1 { color: #059669; margin-bottom: 5px; }
+    .section { margin-top: 30px; }
+    .section-title { font-weight: bold; font-size: 18px; color: #1e293b; border-left: 4px solid #059669; padding-left: 10px; margin-bottom: 10px; }
+    ul { margin-left: 20px; }
+</style>
+</head>
+<body>
+    <div class="header">
+        <h1>Rizq-Share</h1>
+        <p><i>Documentation: Project Problem Statement</i></p>
+    </div>
+
+    <div class="section">
+        <div class="section-title">1. Executive Summary</div>
+        <p>Rizq-Share is a digital ecosystem designed to combat two simultaneous crises in Pakistan: unprecedented food waste at commercial events and chronic hunger among underprivileged communities. The platform serves as a secure, real-time bridge between food donors (caterers/venues) and verified distributors (NGOs).</p>
+    </div>
+
+    <div class="section">
+        <div class="section-title">2. Problem Statement</div>
+        <p>Currently, the catering industry in Pakistan manages thousands of events daily. Due to cultural norms and overestimation, approximately 20% to 30% of prepared food at these events becomes "surplus."</p>
+        <ul>
+            <li><b>Inefficient Distribution:</b> There is no centralized system to connect caterers with nearby NGOs that have the capacity to distribute food quickly.</li>
+            <li><b>Safety Concerns:</b> Donated food is often handled without strict temperature controls, leading to health risks for beneficiaries.</li>
+            <li><b>Logistical Friction:</b> NGOs often find out about surplus food too late, or caterers find it too cumbersome to coordinate pick-ups during busy event hours.</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <div class="section-title">3. The Solution: Rizq-Share</div>
+        <p>Our platform automates the donation lifecycle through the following pillars:</p>
+        <ul>
+            <li><b>Real-Time Listing:</b> Caterers can list surplus food in seconds with portions, type, and expiry details.</li>
+            <li><b>Verified NGO Network:</b> Only background-checked NGOs can claim listings, ensuring the food reaches the right people.</li>
+            <li><b>Hygiene Accountability:</b> A mandatory 4-step safety protocol and digital signature (OTP) verify the quality at handover.</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <div class="section-title">4. Project Goals</div>
+        <ul>
+            <li>Reduce commercial food waste by 40% in targeted urban centers.</li>
+            <li>Ensure 100% adherence to food safety standards through digital orientation for all users.</li>
+            <li>Provide a transparent data dashboard for donors to track their social impact.</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <div class="section-title">5. Conclusion</div>
+        <p>By digitizing the surplus food chain, Rizq-Share transforms a liability (waste) into a community asset, ensuring that no meal is wasted while a child is hungry.</p>
+    </div>
+</body>
+</html>

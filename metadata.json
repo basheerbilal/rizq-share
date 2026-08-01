@@ -1,0 +1,8 @@
+{
+  "name": "Rizq-Share",
+  "description": "A platform connecting caterers with NGOs to eliminate food waste. 'Zaya nahi, Khilayein'.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
